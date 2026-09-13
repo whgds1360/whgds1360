@@ -85,5 +85,9 @@
 <br>
 
 <div align="center">
+  <img src=https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=whgds1360&theme=github_dark)>
+</div>
+
+<div align="center">
   <img src="assets/github-snake.svg" alt="GitHub Contribution Snake" width="800" />
 </div>
