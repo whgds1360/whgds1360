@@ -6,53 +6,171 @@
 
 <h1 align="center">Привет! 👋 Меня зовут Макс</h1>
 
-<h3 align="center">начинающий Python-разработчик</h3>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=700&center=true&vCenter=true&width=750&lines=Desktop+Applications+%F0%9F%92%BB;Telegram+Bots+%F0%9F%A4%96;AI+%26+APIs+%F0%9F%A4%96;Automation+%E2%9A%99%EF%B8%8F;Always+building+something+new+%F0%9F%9A%80" />
 
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=whgds1360&theme=github_dark" width="500"/>
+
+</div>
 
 ### 🧑‍💻 Обо мне
 
 Путь в IT начался с двух курсов на **Stepik**, где я освоил основы программирования.
 Сейчас активно учусь самостоятельно: пишу pet-проекты, изучаю лучшие практики, читаю код open-source и готовлюсь к первой работе / стажировке.
 
-### 🔥 Примеры моих работ
-- **[snake-game](https://github.com/whgds1360/Snake-game)** — 🐍 Современная классическая Змейка на Python (Tkinter). Чистая модульная архитектура, логирование, отдельные сцены, менеджер ресурсов, конфиг через Pydantic и сборка в standalone .exe через Nuitka. + Docker image
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/whgds1360/Snake-game/refs/heads/master/screenshots/app_video.gif" alt="Игра Змейка" width="620" height="480">
 </div>
 
-- **[rec-monitor](https://github.com/whgds1360/rec-monitor)** — 🎮 Rec Monitor — лёгкий оверлей для Windows, который показывает загрузку, температуру и частоту ЦП, ОЗУ и видеокарты поверх игр и приложений в реальном времени. Не нагружает систему, работает в фоновом режиме. Написан на C# / Windows Forms.
 <div align="center">
-  <img src="https://raw.githubusercontent.com/whgds1360/rec-monitor/refs/heads/main/ScreenShots/screenshot.png" alt="rec-monitor">
+
+  ## 📚 Примеры моих работ
+
 </div>
 
-- **[trifusecore-tg-bot](https://github.com/whgds1360/trifusecore-tg-bot)** — ⚙️Telegram-бот с AI, VK-мониторингом, временной почтой и генерацией картинок. Vertical Slice Architecture, Docker-ready. 
-<br>
+## 🖥️ PC Configurator
 
-### 📚 Учебный репозиторий по C#
-У меня есть отдельный **учебный репозиторий** — **[practise-on-sharp#](https://github.com/whgds1360/practise_on_c-)**  
+### ⚡ C# · Avalonia UI · Desktop · Animations
 
-В нём я выполняю лабораторные работы по **Windows Forms** и уже сделал **четыре полноценных проекта**:
+Один из моих самых крупных desktop-проектов.
 
+**Конфигуратор персонального компьютера** на **Avalonia UI** + БД (Dapper + Entity Framework + Mysql + Oracle connector).
+
+### ✨ Особенности
+
+* 🖥️ Сборка конфигурации ПК
+* 🧩 Работа с комплектующими
+* 🪟 Avalonia UI
+* ⚡ C# / .NET
+
+---
+
+## 🤖 TrifuseCore Telegram Bot
+
+### 🧠 Python · AI · Telegram · Docker
+
+Многофункциональная Telegram-платформа с несколькими независимыми возможностями.
+
+**Возможности:**
+
+* 🤖 AI
+* 🎨 Генерация изображений
+* 🔄 VK monitoring
+* 📧 Временная почта
+* 🗄️ Database
+* 🧪 Pytest
+* 🐳 Docker
+* 🧩 Vertical Slice Architecture
+
+**Стек:**
+
+`Python` `Telegram API` `AI` `MySQL` `Docker` `Pytest`
+
+---
+
+## 🐍 Snake Game
+
+### 🎮 Python · Tkinter · Architecture · Docker
+
+Современная реализация классической игры «Змейка».
+
+Проект построен не как простой учебный скрипт, а с отдельными слоями и компонентами.
+
+**Особенности:**
+
+* 🧩 Модульная архитектура
+* 🎬 Отдельные игровые сцены
+* 🛠️ Resource Manager
+* ⚙️ Pydantic configuration
+* 📝 Logging
+* 🖼️ Tkinter + Pillow
+* 📦 Nuitka
+* 🐳 Docker
+* 💻 Standalone `.exe`
+
+<div align="left">
+
+<img src="https://raw.githubusercontent.com/whgds1360/Snake-game/refs/heads/master/screenshots/app_video.gif" width="700" />
+
+</div>
+
+---
+
+## 🎮 Rec Monitor
+
+### ⚡ C# · WinForms · Windows
+
+Лёгкий системный монитор, который работает поверх игр и приложений.
+
+Показывает информацию о:
+
+* 🧠 CPU
+* 🎮 GPU
+* 💾 RAM
+* 🌡️ Temperature
+* ⚡ Frequency
+
+При этом приложение работает в фоне и старается минимально нагружать систему.
+
+<div align="left">
+
+<img src="https://raw.githubusercontent.com/whgds1360/rec-monitor/refs/heads/main/ScreenShots/screenshot.png" width="700" />
+
+</div>
+
+---
+
+## 📨 VK → Telegram Bot
+
+### 🔄 Python · VK API · Telegram API · Async
+
+Асинхронный бот для автоматической пересылки сообщений из VK в Telegram.
+
+Использует **Long Poll API**, разделение проекта на модули и асинхронную обработку. Репозиторий сейчас имеет 7 звёзд.
+
+---
+
+<div align="left">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:58A6FF&height=120&section=footer" width="100%" />
+
+</div>
+
+## 📚 Учебный репозиторий по C#
+
+### 🖥️ WinForms · Guna UI 2 · PostgreSQL · APIs
+
+У меня есть отдельный **учебный репозиторий** — **[practise-on-sharp#](https://github.com/whgds1360/practise_on_c-)**
+
+### Проекты:
+
+* 🖥️ Pure WinForms
+* 🎨 WinForms + Guna UI 2
+* 🧮 Calculator
+* 🌤️ Weather App
+* 🔐 Authorization App
+* 🗄️ PostgreSQL
+* 🌐 Open-Meteo API
+* ⚡ HttpClient
+
+### Примеры работ:
 - **Чистый WinForms** — классическое приложение только на стандартных компонентах .NET (без сторонних библиотек)
 - **WinForms + Guna 2 Framework** — современное приложение с красивым UI, анимациями и кастомными контролами
-    <div align="center">
+    <div align="left">
         <img src="https://github.com/whgds1360/practise_on_c-/blob/main/screenshots/LABA%202-3.png?raw=true" alt="LABA 2-3">
     </div>  
 - **Калькулятор WinForms + Guna 2** — удобный калькулятор с стильным интерфейсом на Guna UI 2
-    <div align="center">
+    <div align="left">
         <img src="https://github.com/whgds1360/practise_on_c-/blob/main/screenshots/LABA%204.png?raw=true" alt="LABA 4">
     </div>
 - **Приложение погода WinForms + Guna 2 Framework** 
    Приложение погоды работающий на HttpClient с OpenMeteo api
    Использован фреймворк **Guna UI 2** (анимации, кастомные кнопки, панели, графики, темы и т.д.).
-   <div align="center">
+   <div align="left">
     <img src="https://github.com/whgds1360/practise_on_c-/blob/main/screenshots/LABA%205.png?raw=true" alt="LABA 5">
    </div>
 - **Приложение для авторизации + Guna 2 Framework** 
    Приложение для авторизации работающее на драйвере Npgsql и СУБД PostgreSQL
    Использован фреймворк **Guna UI 2** (анимации, кастомные кнопки, панели, графики, темы и т.д.).
-   <div align="center">
+   <div align="left">
     <img src="https://github.com/whgds1360/practise_on_c-/blob/main/screenshots/LABA%206.png?raw=true" alt="LABA 6">
    </div>
 
@@ -60,33 +178,76 @@
 
 ## 📜 Мои сертификаты
 
-<div align="center">
+<table>
+<tr>
+<td align="center" width="50%">
 
-|                                                                        |                                                                        |
-|:----------------------------------------------------------------------:|:----------------------------------------------------------------------:|
-|             ![DevOps](assets/DevOps.png)                               |                      ![Docker](assets/Docker.jpg)                      |
-|          **DevOps-инженер**<br>Stepik, 2021                            |                  **Контейнеризация** <br>Stepik, 2021                  |
-|           ![Markdown](assets/Markdown.jpg)                             |                    ![Python](assets/PythonResult.jpg)                  |
-|             **Markdown**<br>Stepik, 2022                               | **Старт карьеры Python-программиста** <br>Код будущего МФТИ, 2025-2026 |
-|                ![Git](assets/Git.png)                                  |                    ![Sberbank](assets/SberBank.jpg)                    |
-|            **Основы Git**<br>Stepik, 2018                              |         **Цифровой марафон** <br> Школа 21 от сбербанка, 2026          |
+<img src="assets/DevOps.png" width="400">
 
-</div>
+### DevOps-инженер
 
-### 🌐 Соцсети
+**Stepik · 2021**
 
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/13606155) 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:whgds1360@gmail.com) 
-[![Telegram](https://img.shields.io/badge/Telegram-229ED9?logo=telegram&logoColor=white)](https://t.me/whgds1360)
+</td>
 
-### Открыт к общению, менторству и стажировкам! 🌐 Пиши в Telegram
+<td align="center" width="50%">
+
+<img src="assets/Docker.jpg" width="400">
+
+### Контейнеризация
+
+**Stepik · 2021**
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+
+<img src="assets/Markdown.jpg" width="400">
+
+### Markdown
+
+**Stepik · 2022**
+
+</td>
+
+<td align="center" width="50%">
+
+<img src="assets/PythonResult.jpg" width="400">
+
+### Старт карьеры Python-программиста
+
+**Код будущего МФТИ · 2025–2026**
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+
+<img src="assets/Git.png" width="400">
+
+### Основы Git
+
+**Stepik · 2018**
+
+</td>
+
+<td align="center" width="50%">
+
+<img src="assets/SberBank.jpg" width="400">
+
+### Цифровой марафон
+
+**Школа 21 от Сбербанка · 2026**
+
+</td>
+</tr>
+</table>
 
 </div>
 <br>
-
-<div align="center">
-  <img src=https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=whgds1360&theme=github_dark)>
-</div>
 
 <div align="center">
   <img src="assets/github-snake.svg" alt="GitHub Contribution Snake" width="800" />
