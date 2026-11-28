@@ -1,179 +1,97 @@
 <br clear="both">
 
 <div align="center">
-  <img height="300" width="600" src="https://camo.githubusercontent.com/eb9a03df460c356513c94d8e4685f99794ddcf32f62bf4dcdacac40d3c94a50e/68747470733a2f2f692e70696e696d672e636f6d2f6f726967696e616c732f37372f63612f61332f37376361613332383834643733356434333961646534356261333766656166322e676966" alt="Welcome GIF" />
-</div>
-
-<h1 align="center">Привет! 👋 Меня зовут Макс</h1>
-
-<div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=700&center=true&vCenter=true&width=750&lines=Desktop+Applications+%F0%9F%92%BB;Telegram+Bots+%F0%9F%A4%96;AI+%26+APIs+%F0%9F%A4%96;Automation+%E2%9A%99%EF%B8%8F;Always+building+something+new+%F0%9F%9A%80" />
 
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=whgds1360&theme=github_dark" width="500"/>
-
-</div>
-
-### 🧑‍💻 Обо мне
-
-Путь в IT начался с двух курсов на **Stepik**, где я освоил основы программирования.
-Сейчас активно учусь самостоятельно: пишу pet-проекты, изучаю лучшие практики, читаю код open-source и готовлюсь к первой работе / стажировке.
+  <img src="assets/top-languages-by-repo.svg" alt="Top Languages by Repo — C# 29.2%, Python 20.8%, Batchfile 14.2%, SQL 12.5%, HTML 6.7%, PHP 5.8%, Dockerfile 4.2%, Docker Compose 4.2%, CSS 2.4%" width="500" />
 
 </div>
 
 <div align="center">
+  <h2>🧑‍💻 Обо мне<h2>
 
-  ## 📚 Примеры моих работ
-
+  <pre>Меня зовут Макс, путь в IT начался с двух курсов на **Stepik**, где я освоил основы программирования.
+  Сейчас активно учусь самостоятельно: пишу pet-проекты, изучаю лучшие практики, читаю код open-source и готовлюсь к первой работе / стажировке.
+  </pre>
 </div>
 
-## 🖥️ PC Configurator
 
-### ⚡ C# · Avalonia UI · Desktop · Animations
+<div align="center">
 
-Один из моих самых крупных desktop-проектов.
+<h2>📚 Примеры моих работ</h2>
 
-**Конфигуратор персонального компьютера** на **Avalonia UI** + БД (Dapper + Entity Framework + Mysql + Oracle connector).
+<table width="100%">
+  <tr>
+    <td colspan="2" width="33%" align="center" valign="top">
+      <h3><a href="https://github.com/whgds1360/pc-configurator">PC Configurator</a></h3>
+      <p>Подбор комплектующих и сборка конфигурации ПК.<br>
+      <sub>C# · Avalonia UI · Dapper · Entity Framework</sub></p>
+    </td>
+    <td colspan="2" width="33%" align="center" valign="top">
+      <h3><a href="https://github.com/whgds1360/trifusecore-tg-bot">TrifuseCore Telegram Bot</a></h3>
+      <p>Telegram-бот с ИИ, генерацией изображений, мониторингом VK и временной почтой.<br>
+      <sub>Python · MySQL · Docker · Pytest</sub></p>
+    </td>
+    <td colspan="2" width="33%" align="center" valign="top">
+      <h3><a href="https://github.com/whgds1360/vk-to-tg-bot">VK → Telegram Bot</a></h3>
+      <p>Асинхронный бот, который пересылает новые сообщения из VK в Telegram через Long Poll.<br>
+      <sub>Python · VK API · Telegram API</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3" width="50%" align="center" valign="top">
+      <h3><a href="https://github.com/whgds1360/snake-game">Snake Game</a></h3>
+      <p>Классическая «Змейка» с отдельными игровыми сценами, настройками и сборкой в .exe.<br>
+      <sub>Python · Tkinter · Nuitka · Docker</sub></p>
+      <img src="https://raw.githubusercontent.com/whgds1360/snake-game/master/screenshots/gameplay.png" width="320" alt="Игровое поле Snake Game">
+    </td>
+    <td colspan="3" width="50%" align="center" valign="top">
+      <h3><a href="https://github.com/whgds1360/rec-monitor">Rec Monitor</a></h3>
+      <p>Оверлей для Windows с загрузкой CPU, GPU и RAM, температурой и частотами.<br>
+      <sub>C# · WinForms</sub></p>
+      <img src="https://raw.githubusercontent.com/whgds1360/rec-monitor/main/ScreenShots/screenshot.png" width="132" alt="Панель системных показателей Rec Monitor">
+    </td>
+  </tr>
+</table>
 
-### ✨ Особенности
+<h2>📚 <a href="https://github.com/whgds1360/practise-on-sharp">Учебный репозиторий по C#</a></h2>
 
-* 🖥️ Сборка конфигурации ПК
-* 🧩 Работа с комплектующими
-* 🪟 Avalonia UI
-* ⚡ C# / .NET
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>Интерфейс WinForms</h3>
+      <p>Меню учебного приложения с анимациями и собственными элементами управления.<br>
+      <sub>C# · WinForms · Guna UI 2</sub></p>
+      <img src="https://raw.githubusercontent.com/whgds1360/practise-on-sharp/main/screenshots/LABA%202-3.png" width="400" alt="Меню учебного приложения WinForms">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>Калькулятор</h3>
+      <p>Калькулятор с арифметическими операциями и собственным интерфейсом.<br>
+      <sub>C# · WinForms · Guna UI 2</sub></p>
+      <img src="https://raw.githubusercontent.com/whgds1360/practise-on-sharp/main/screenshots/LABA%204.png" width="105" alt="Интерфейс калькулятора">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <h3>Прогноз погоды</h3>
+      <p>Приложение показывает температуру по названию города.<br>
+      <sub>C# · WinForms · HttpClient · Open-Meteo</sub></p>
+      <img src="https://raw.githubusercontent.com/whgds1360/practise-on-sharp/main/screenshots/LABA%205.png" width="128" alt="Интерфейс прогноза погоды">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>Авторизация</h3>
+      <p>Форма входа и регистрации с базой данных PostgreSQL.<br>
+      <sub>C# · WinForms · Npgsql · PostgreSQL</sub></p>
+      <img src="https://raw.githubusercontent.com/whgds1360/practise-on-sharp/main/screenshots/LABA%206.png" width="148" alt="Форма входа в учебном приложении">
+    </td>
+  </tr>
+</table>
 
----
-
-## 🤖 TrifuseCore Telegram Bot
-
-### 🧠 Python · AI · Telegram · Docker
-
-Многофункциональная Telegram-платформа с несколькими независимыми возможностями.
-
-**Возможности:**
-
-* 🤖 AI
-* 🎨 Генерация изображений
-* 🔄 VK monitoring
-* 📧 Временная почта
-* 🗄️ Database
-* 🧪 Pytest
-* 🐳 Docker
-* 🧩 Vertical Slice Architecture
-
-**Стек:**
-
-`Python` `Telegram API` `AI` `MySQL` `Docker` `Pytest`
-
----
-
-## 🐍 Snake Game
-
-### 🎮 Python · Tkinter · Architecture · Docker
-
-Современная реализация классической игры «Змейка».
-
-Проект построен не как простой учебный скрипт, а с отдельными слоями и компонентами.
-
-**Особенности:**
-
-* 🧩 Модульная архитектура
-* 🎬 Отдельные игровые сцены
-* 🛠️ Resource Manager
-* ⚙️ Pydantic configuration
-* 📝 Logging
-* 🖼️ Tkinter + Pillow
-* 📦 Nuitka
-* 🐳 Docker
-* 💻 Standalone `.exe`
+</div>
 
 <div align="left">
 
-<img src="https://raw.githubusercontent.com/whgds1360/Snake-game/refs/heads/master/screenshots/app_video.gif" width="700" />
-
 </div>
-
----
-
-## 🎮 Rec Monitor
-
-### ⚡ C# · WinForms · Windows
-
-Лёгкий системный монитор, который работает поверх игр и приложений.
-
-Показывает информацию о:
-
-* 🧠 CPU
-* 🎮 GPU
-* 💾 RAM
-* 🌡️ Temperature
-* ⚡ Frequency
-
-При этом приложение работает в фоне и старается минимально нагружать систему.
-
-<div align="left">
-
-<img src="https://raw.githubusercontent.com/whgds1360/rec-monitor/refs/heads/main/ScreenShots/screenshot.png" width="700" />
-
-</div>
-
----
-
-## 📨 VK → Telegram Bot
-
-### 🔄 Python · VK API · Telegram API · Async
-
-Асинхронный бот для автоматической пересылки сообщений из VK в Telegram.
-
-Использует **Long Poll API**, разделение проекта на модули и асинхронную обработку. Репозиторий сейчас имеет 7 звёзд.
-
----
-
-<div align="left">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:58A6FF&height=120&section=footer" width="100%" />
-
-</div>
-
-## 📚 Учебный репозиторий по C#
-
-### 🖥️ WinForms · Guna UI 2 · PostgreSQL · APIs
-
-У меня есть отдельный **учебный репозиторий** — **[practise-on-sharp#](https://github.com/whgds1360/practise_on_c-)**
-
-### Проекты:
-
-* 🖥️ Pure WinForms
-* 🎨 WinForms + Guna UI 2
-* 🧮 Calculator
-* 🌤️ Weather App
-* 🔐 Authorization App
-* 🗄️ PostgreSQL
-* 🌐 Open-Meteo API
-* ⚡ HttpClient
-
-### Примеры работ:
-- **Чистый WinForms** — классическое приложение только на стандартных компонентах .NET (без сторонних библиотек)
-- **WinForms + Guna 2 Framework** — современное приложение с красивым UI, анимациями и кастомными контролами
-    <div align="left">
-        <img src="https://github.com/whgds1360/practise_on_c-/blob/main/screenshots/LABA%202-3.png?raw=true" alt="LABA 2-3">
-    </div>  
-- **Калькулятор WinForms + Guna 2** — удобный калькулятор с стильным интерфейсом на Guna UI 2
-    <div align="left">
-        <img src="https://github.com/whgds1360/practise_on_c-/blob/main/screenshots/LABA%204.png?raw=true" alt="LABA 4">
-    </div>
-- **Приложение погода WinForms + Guna 2 Framework** 
-   Приложение погоды работающий на HttpClient с OpenMeteo api
-   Использован фреймворк **Guna UI 2** (анимации, кастомные кнопки, панели, графики, темы и т.д.).
-   <div align="left">
-    <img src="https://github.com/whgds1360/practise_on_c-/blob/main/screenshots/LABA%205.png?raw=true" alt="LABA 5">
-   </div>
-- **Приложение для авторизации + Guna 2 Framework** 
-   Приложение для авторизации работающее на драйвере Npgsql и СУБД PostgreSQL
-   Использован фреймворк **Guna UI 2** (анимации, кастомные кнопки, панели, графики, темы и т.д.).
-   <div align="left">
-    <img src="https://github.com/whgds1360/practise_on_c-/blob/main/screenshots/LABA%206.png?raw=true" alt="LABA 6">
-   </div>
-
 <div align="center">
 
 ## 📜 Мои сертификаты
