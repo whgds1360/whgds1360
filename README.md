@@ -42,7 +42,7 @@
       <h3><a href="https://github.com/whgds1360/snake-game">Snake Game</a></h3>
       <p>Классическая «Змейка» с отдельными игровыми сценами, настройками и сборкой в .exe.<br>
       <sub>Python · Tkinter · Nuitka · Docker</sub></p>
-      <img src="https://raw.githubusercontent.com/whgds1360/snake-game/master/screenshots/gameplay.png" width="320" alt="Игровое поле Snake Game">
+      <img src="https://github.com/whgds1360/snake-game/blob/master/screenshots/app_video.gif?raw=true" width="320" alt="Игровое поле Snake Game">
     </td>
     <td colspan="3" width="50%" align="center" valign="top">
       <h3><a href="https://github.com/whgds1360/rec-monitor">Rec Monitor</a></h3>
