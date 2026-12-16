@@ -1,5 +1,5 @@
-<br clear="both">
-
+<div align="center">
+  
   <img src="assets/top-languages-by-repo.svg" alt="Top Languages by Repo — C# 29.2%, Python 20.8%, Batchfile 14.2%, SQL 12.5%, HTML 6.7%, PHP 5.8%, Dockerfile 4.2%, Docker Compose 4.2%, CSS 2.4%" width="500" />
 
 </div>
