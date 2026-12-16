@@ -1,13 +1,13 @@
 <br clear="both">
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=700&center=true&vCenter=true&width=750&lines=Desktop+Applications+%F0%9F%92%BB;Telegram+Bots+%F0%9F%A4%96;AI+%26+APIs+%F0%9F%A4%96;Automation+%E2%9A%99%EF%B8%8F;Always+building+something+new+%F0%9F%9A%80" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=700&center=true&vCenter=true&width=750&lines=Desktop+Applications;Telegram+Bots;AI+APIs;Automation;Always+building+something+new" />
 
   <img src="assets/top-languages-by-repo.svg" alt="Top Languages by Repo — C# 29.2%, Python 20.8%, Batchfile 14.2%, SQL 12.5%, HTML 6.7%, PHP 5.8%, Dockerfile 4.2%, Docker Compose 4.2%, CSS 2.4%" width="500" />
 
 </div>
 
-<h2 align="center">🧑‍💻 Обо мне</h2>
+<h2 align="center"> Обо мне</h2>
 
 <p align="justify">
   Меня зовут Макс, путь в IT начался с двух курсов на <strong>Stepik</strong>, где я освоил основы программирования.
@@ -17,7 +17,7 @@
 
 <div align="center">
 
-<h2>📚 Примеры моих работ</h2>
+<h2> Примеры моих работ</h2>
 
 <table width="100%">
   <tr>
@@ -53,7 +53,7 @@
   </tr>
 </table>
 
-<h2>📚 <a href="https://github.com/whgds1360/practise-on-sharp">Учебный репозиторий по C#</a></h2>
+<h2> <a href="https://github.com/whgds1360/practise-on-sharp">Учебный репозиторий по C#</a></h2>
 
 <table width="100%">
   <tr>
@@ -93,7 +93,7 @@
 </div>
 <div align="center">
 
-## 📜 Мои сертификаты
+##  Мои сертификаты
 
 <table>
 <tr>
