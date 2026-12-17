@@ -9,24 +9,24 @@
   <tr>
     <td colspan="2" width="33%" align="center" valign="top">
       <h3><a href="https://github.com/whgds1360/pc-configurator">PC Configurator</a></h3>
-      <p>Подбор комплектующих и сборка конфигурации ПК.<br>
+      <p>Подбор комплектующих ПК.<br>
       <sub>C# · Avalonia UI · Dapper · Entity Framework</sub></p>
     </td>
     <td colspan="2" width="33%" align="center" valign="top">
       <h3><a href="https://github.com/whgds1360/trifusecore-tg-bot">TrifuseCore Telegram Bot</a></h3>
-      <p>Telegram-бот с ИИ, генерацией изображений, мониторингом VK и временной почтой.<br>
+      <p>ТГ бот ИИ + перессылка сообщений VK + временная почта.<br>
       <sub>Python · MySQL · Docker · Pytest</sub></p>
     </td>
     <td colspan="2" width="33%" align="center" valign="top">
       <h3><a href="https://github.com/whgds1360/vk-to-tg-bot">VK → Telegram Bot</a></h3>
-      <p>Асинхронный бот, который пересылает новые сообщения из VK в Telegram через Long Poll.<br>
+      <p>Асинхронный бот для пересылки новые сообщения из VK в Telegram<br>
       <sub>Python · VK API · Telegram API</sub></p>
     </td>
   </tr>
   <tr>
     <td colspan="3" width="50%" align="center" valign="top">
       <h3><a href="https://github.com/whgds1360/snake-game">Snake Game</a></h3>
-      <p>Классическая «Змейка» с отдельными игровыми сценами, настройками и сборкой в .exe.<br>
+      <p>Классическая змейка, репозиторий - эксперимент<br>
       <sub>Python · Tkinter · Nuitka · Docker</sub></p>
       <img src="https://github.com/whgds1360/snake-game/blob/master/screenshots/app_video.gif?raw=true" width="320" alt="Игровое поле Snake Game">
     </td>
@@ -45,13 +45,13 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <h3>Интерфейс WinForms</h3>
-      <p>Меню учебного приложения с анимациями и собственными элементами управления.<br>
+      <p>Учебно одно из первых моих на WinForm<br>
       <sub>C# · WinForms · Guna UI 2</sub></p>
       <img src="https://raw.githubusercontent.com/whgds1360/practise-on-sharp/main/screenshots/LABA%202-3.png" width="400" alt="Меню учебного приложения WinForms">
     </td>
     <td width="50%" align="center" valign="top">
       <h3>Калькулятор</h3>
-      <p>Калькулятор с арифметическими операциями и собственным интерфейсом.<br>
+      <p>Калькулятор<br>
       <sub>C# · WinForms · Guna UI 2</sub></p>
       <img src="https://raw.githubusercontent.com/whgds1360/practise-on-sharp/main/screenshots/LABA%204.png" width="105" alt="Интерфейс калькулятора">
     </td>
@@ -59,7 +59,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <h3>Прогноз погоды</h3>
-      <p>Приложение показывает температуру по названию города.<br>
+      <p>Попробовал работу с RestApi в c#<br>
       <sub>C# · WinForms · HttpClient · Open-Meteo</sub></p>
       <img src="https://raw.githubusercontent.com/whgds1360/practise-on-sharp/main/screenshots/LABA%205.png" width="128" alt="Интерфейс прогноза погоды">
     </td>
