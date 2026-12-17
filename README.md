@@ -151,7 +151,3 @@
 
 </div>
 <br>
-
-<div align="center">
-  <img src="assets/github-snake.svg" alt="GitHub Contribution Snake" width="800" />
-</div>
